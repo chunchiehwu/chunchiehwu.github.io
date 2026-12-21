@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-18'
+  last_updated: '2026-12-21'
 papers:
   s4Wt5kQAAAAJ:0EnyYjriUFMC:
     citations: 26
@@ -14,7 +14,7 @@ papers:
     title: Relationship of brain temperature and cerebrovascular reserve in patients with chronic steno-occlusive disease
     year: '2016'
   s4Wt5kQAAAAJ:4JMBOYKVnBMC:
-    citations: 28
+    citations: 29
     title: Magnetic resonance evidence of increased iron content in subcortical brain regions in asymptomatic Alzheimer's disease
     year: '2023'
   s4Wt5kQAAAAJ:4TOpqqG69KYC:
@@ -70,7 +70,7 @@ papers:
     title: 'Cerebral MR oximetry during acetazolamide augmentation: Beyond cerebrovascular reactivity in hemodynamic failure'
     year: '2019'
   s4Wt5kQAAAAJ:R3hNpaxXUhUC:
-    citations: 3
+    citations: 4
     title: 'Alterations in functional network topology within normal hemispheres contralateral to anterior circulation steno-occlusive disease: A resting-state BOLD study'
     year: '2022'
   s4Wt5kQAAAAJ:RHpTSmoSYBkC:
@@ -90,7 +90,7 @@ papers:
     title: Simultaneous cerebral blood flow and bold oxygen level dependent signal assessments using multi-band multi-echo pseudo-continuous arterial spin labeling (M2-PCASL)
     year: '2017'
   s4Wt5kQAAAAJ:W7OEmFMy1HYC:
-    citations: 98
+    citations: 99
     title: 'The effects of music on brain functional networks: a network analysis'
     year: '2013'
   s4Wt5kQAAAAJ:WF5omc3nYNoC:
@@ -154,7 +154,7 @@ papers:
     title: "Race modifies default mode connectivity in Alzheimer\u2019s disease"
     year: '2020'
   s4Wt5kQAAAAJ:hFOr9nPyWt4C:
-    citations: 98
+    citations: 99
     title: Which multiband factor should you choose for your resting-state fMRI study?
     year: '2021'
   s4Wt5kQAAAAJ:iH-uZ7U-co4C:
@@ -178,7 +178,7 @@ papers:
     title: Visual memory correlates with AD biomarkers in cognitively unimpaired individuals
     year: '2026'
   s4Wt5kQAAAAJ:mB3voiENLucC:
-    citations: 98
+    citations: 99
     title: Which multiband factor should you choose for your resting-state fMRI study?
     year: '2019'
   s4Wt5kQAAAAJ:mVmsd5A6BfQC:
