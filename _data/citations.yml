@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-12-21'
+  last_updated: '2026-12-28'
 papers:
   s4Wt5kQAAAAJ:0EnyYjriUFMC:
-    citations: 26
+    citations: 27
     title: Interactions of Insula Subdivisions-Based Networks with Default-Mode and Central-Executive Networks in Mild Cognitive Impairment
     year: '2017'
   s4Wt5kQAAAAJ:3fE2CSJIrl8C:
@@ -50,7 +50,7 @@ papers:
     title: "Variability of Resting\u2010State Functional MRI Graph Theory Metrics across 3T Platforms"
     year: '2019'
   s4Wt5kQAAAAJ:LkGwnXOMwfcC:
-    citations: 257
+    citations: 259
     title: Interactions of the salience network and its subsystems with the default-mode and the central-executive networks in normal aging and mild cognitive impairment
     year: '2017'
   s4Wt5kQAAAAJ:M3NEmzRMIkIC:
@@ -110,7 +110,7 @@ papers:
     title: Reproducibility of resting state functional MRI graph theory metrics across three MRI platforms at 3.0T
     year: '2017'
   s4Wt5kQAAAAJ:YsMSGLbcyi4C:
-    citations: 32
+    citations: 31
     title: "The effects of acetazolamide on the evaluation of cerebral hemodynamics and functional connectivity using blood oxygen level\u2013dependent MR imaging in patients with chronic steno \u2026"
     year: '2017'
   s4Wt5kQAAAAJ:ZeXyd9-uunAC:
@@ -198,6 +198,6 @@ papers:
     title: "Probing locus coeruleus functional network in healthy aging and its association with Alzheimer\u2019s disease biomarkers using pupillometry"
     year: '2025'
   s4Wt5kQAAAAJ:ufrVoPGSRksC:
-    citations: 31
+    citations: 32
     title: Racial differences in insular connectivity and thickness and related cognitive impairment in hypertension
     year: '2017'
